@@ -1,0 +1,48 @@
+/**
+ * Estilos de checkout - WC Chilexpress Shipping
+ *
+ * @author Hector Riquelme
+ */
+
+/* Campo de comuna Chilexpress */
+.chilexpress-comuna-field {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.chilexpress-comuna-field label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.chilexpress-comuna-select {
+    width: 100%;
+    min-height: 40px;
+}
+
+/* Select2 ajustes */
+.chilexpress-comuna-field .select2-container {
+    width: 100% !important;
+}
+
+.chilexpress-comuna-field .select2-container .select2-selection--single {
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.chilexpress-comuna-field .select2-container .select2-selection--single .select2-selection__rendered {
+    line-height: 40px;
+    padding-left: 12px;
+}
+
+.chilexpress-comuna-field .select2-container .select2-selection--single .select2-selection__arrow {
+    height: 38px;
+}
+
+/* Opciones de envío Chilexpress en el checkout */
+.woocommerce-shipping-methods li label {
+    display: inline-block;
+    cursor: pointer;
+}

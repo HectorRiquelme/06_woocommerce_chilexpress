@@ -1,0 +1,75 @@
+/**
+ * Estilos de administración - WC Chilexpress Shipping
+ *
+ * @author Hector Riquelme
+ */
+
+/* Meta boxes */
+.chilexpress-tracking-box,
+.chilexpress-ot-box {
+    padding: 5px 0;
+}
+
+.chilexpress-tracking-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.chilexpress-tracking-actions .button {
+    flex: 1;
+    text-align: center;
+}
+
+.chilexpress-last-status {
+    background: #f0f6fc;
+    border-left: 4px solid #2271b1;
+    padding: 8px 12px;
+    margin: 10px 0;
+}
+
+.chilexpress-external-link {
+    display: inline-block;
+    margin-top: 5px;
+    text-decoration: none;
+}
+
+.chilexpress-success {
+    color: #00a32a;
+    font-weight: 600;
+}
+
+.chilexpress-error {
+    color: #d63638;
+    font-weight: 600;
+}
+
+.chilexpress-ot-number {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #2271b1;
+    font-family: monospace;
+}
+
+.chilexpress-ot-details {
+    margin: 5px 0 15px;
+    padding-left: 20px;
+}
+
+.chilexpress-ot-details li {
+    margin-bottom: 4px;
+}
+
+/* Tabla de tracking */
+#chilexpress-tracking-result {
+    margin-top: 12px;
+}
+
+#chilexpress-tracking-result table {
+    font-size: 12px;
+}
+
+#chilexpress-tracking-result table th {
+    font-size: 11px;
+    text-transform: uppercase;
+}
